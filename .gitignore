@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# YOLO model weights (downloaded at runtime)
+*.pt
+*.onnx
+*.engine
+
+# Logs & output
+logs/
+test_logs/
+
+# Test scripts
+test_*.py
+
+# OS
+.DS_Store
+Thumbs.db
